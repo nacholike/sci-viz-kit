@@ -1,0 +1,37 @@
+{
+  "figure_id": "fig1",
+  "chart_type": "box",
+  "data": {
+    "path": "/app/work/tiny_demo.csv"
+  },
+  "x": "treatment",
+  "y": "plant_height_cm",
+  "x_label": "Treatment",
+  "y_label": "Plant height (cm)",
+  "units": {
+    "y": "cm"
+  },
+  "title": "Plant height by fertilizer treatment (synthetic demo)",
+  "width_mm": 85,
+  "caption": "图 1. 合成示例数据（n = 15，每组 5 个重复）中三种施肥处理下株高的箱线图。颜色与填充纹理共同区分处理组，箱体为四分位距（IQR），箱内横线为中位数，须线延伸至 1.5×IQR 内最远的数据点，灰散点为单个样本，不表示误差线。",
+  "allowed_numbers": [
+    1.5
+  ],
+  "caption_claims": [
+    {
+      "group": "Control",
+      "metric": "mean",
+      "value": 11.94
+    },
+    {
+      "group": "LowDose",
+      "metric": "mean",
+      "value": 15.6
+    },
+    {
+      "group": "HighDose",
+      "metric": "mean",
+      "value": 18.69
+    }
+  ]
+}

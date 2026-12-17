@@ -1,0 +1,78 @@
+# sci-viz-kit 的资源与运行时声明（v3，2026-12-17）
+# 文本资源由本包自带；Python 依赖由评测环境预装。以下版本为作者实测环境版本（见 tested_versions）。
+skill:
+  name: sci-viz-kit
+  entry: SKILL.md
+  version: "3.0"
+  license: "text resources for this contest submission"
+runtime:
+  python: ">=3.10 (tested on 3.12.11)"
+  workdir: /app/work
+  output_dir: /app/output
+  input_files: ["/input/case.json", "/input/task.md"]
+  network_required: false
+  expected_wall_seconds: "local synthetic demo end-to-end < 10 s; not benchmarked on official cases"
+  budget: "64 model requests / 900 s / 16384 tokens per response (Harbor)"
+install_command: >-
+  python3 -m pip install "numpy>=1.26,<2" "pandas>=2.0,<3" "matplotlib>=3.8,<4" "scipy>=1.11,<2" "Pillow>=10,<12" "openpyxl>=3.1,<4" "xlrd>=2.0,<3"
+python_packages:
+  - name: numpy
+    required: true
+    tested: "1.26.4"
+    install: "pip install 'numpy>=1.26,<2'"
+  - name: pandas
+    required: true
+    tested: "2.2.3"
+    install: "pip install 'pandas>=2.0,<3'"
+  - name: matplotlib
+    required: true
+    tested: "3.11.0"
+    install: "pip install 'matplotlib>=3.8,<4'"
+  - name: scipy
+    required: true
+    note: 用于 Welch t / ANOVA / Kruskal-Wallis / Levene / Tukey HSD / Shapiro-Wilk / Mann-Whitney / chi-square / Pearson & Spearman 等检验；缺失时相关与描述统计仍可算，但检验写 null 并列入 not_computed
+    tested: "1.17.1"
+    install: "pip install 'scipy>=1.11,<2'"
+  - name: Pillow
+    required: true
+    note: 读取 PNG 像素与 DPI 做校验
+    tested: "10.4.0"
+    install: "pip install 'Pillow>=10,<12'"
+  - name: openpyxl
+    required: false
+    note: 读取 .xlsx 时需要
+    tested: "3.1.5"
+    install: "pip install 'openpyxl>=3.1,<4'"
+  - name: xlrd
+    required: false
+    note: 读取旧版 .xls 时需要（UCI Concrete 原始文件即 .xls）
+    tested: "2.0.2"
+    install: "pip install 'xlrd>=2.0,<3'"
+  - name: pyarrow
+    required: false
+    note: 读取 .parquet 时需要；作者机器未安装，未实测 parquet 路径
+    tested: null
+    install: "pip install pyarrow"
+text_resources:
+  - SKILL.md
+  - GITHUB_URL.txt
+  - README.md
+  - SUBMISSION.md
+  - environment/resources.yaml
+  - scripts/vizkit.py
+  - scripts/verify_output.py
+  - scripts/self_check.sh
+  - scripts/fault_injection_test.py
+  - resources/spec_reference.md
+  - resources/chart_selection.md
+  - resources/encoding_readability.md
+  - resources/export_specs.md
+  - resources/annotation_and_caption.md
+  - resources/consistency_rules.md
+  - resources/failure_handling.md
+  - examples/example_invocation.md
+  - examples/tiny_demo.csv
+  - examples/example_spec_box.json
+  - examples/example_result_excerpt.json
+binary_in_package: none
+external_inputs_at_runtime: "/input/case.json, /input/task.md, /input/<data files and any data-dictionary documents>"
