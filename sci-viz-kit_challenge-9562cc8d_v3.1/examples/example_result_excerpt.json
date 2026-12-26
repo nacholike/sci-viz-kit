@@ -1,0 +1,632 @@
+{
+ "_note": "示例（示意）：在合成演示数据 examples/tiny_demo.csv（15 行，非任何官方固定数据集）上实际运行 vizkit 得到的 result.json 节选/脱敏版；路径已改写为 /app/output 占位，请按 SKILL.md 在评测输入上重新生成。",
+ "case_id": "viz-demo-synthetic-001",
+ "status": "complete",
+ "summary": "Rendered 1 figure(s): fig1 = box (Plant height by fertilizer treatment (synthetic demo))",
+ "figures": [
+  {
+   "figure_id": "fig1",
+   "chart_type": "box",
+   "title": "Plant height by fertilizer treatment (synthetic demo)",
+   "files": {
+    "png": "/app/output/figures/fig1.png",
+    "svg": "/app/output/figures/fig1.svg",
+    "pdf": "/app/output/figures/fig1.pdf"
+   },
+   "png_px": [
+    1003,
+    722
+   ],
+   "dpi": 299.9994,
+   "width_mm": 85.0,
+   "height_mm": 61.199999999999996,
+   "x_label": "Treatment",
+   "y_label": "Plant height (cm)",
+   "caption": "图 1. 合成示例数据（n = 15，每组 5 个重复）中三种施肥处理下株高的箱线图。颜色与填充纹理共同区分处理组，箱体为四分位距（IQR），箱内横线为中位数，须线延伸至 1.5×IQR 内最远的数据点，灰散点为单个样本，不表示误差线。",
+   "error_bar_definition": null,
+   "error_bar": null,
+   "units": {
+    "y": "cm"
+   },
+   "units_source": {
+    "y": "spec"
+   },
+   "field_semantics": {},
+   "palette_used": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73"
+   ],
+   "palette_audit": {
+    "colors": [
+     "#0072B2",
+     "#E69F00",
+     "#009E73"
+    ],
+    "n_colors": 3,
+    "min_deltaE_normal": 70.123,
+    "min_deltaE_deutan": 55.688,
+    "min_deltaE_protan": 51.557,
+    "min_greyscale_L_gap": 11.77,
+    "thresholds": {
+     "cvd_deltaE_min": 12.0,
+     "greyscale_L_gap_min": 10.0
+    },
+    "pass_without_secondary": true,
+    "secondary_encoding": true,
+    "pass": true
+   },
+   "secondary_encoding": true,
+   "data_source": "/app/work/tiny_demo.csv",
+   "data_source_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46",
+   "data_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46",
+   "data_snapshot": "/app/output/code/data_fig1.csv",
+   "stats_path": "/app/output/stats_fig1.json",
+   "spec_path": "/app/output/spec_fig1.json",
+   "cleaning_path": "/app/output/cleaning_fig1.json",
+   "code_path": "/app/output/code/fig1_plot.py",
+   "cleaned_csv": "/app/output/cleaned/cleaned_fig1.csv",
+   "clean_code_path": "/app/output/code/clean_fig1.py",
+   "reproduce_cmd": "cd out/code && python3 fig1_plot.py",
+   "plotted_values": [
+    {
+     "key": [
+      "Control"
+     ],
+     "n": 5,
+     "mean": 11.941999999999998,
+     "sd": 0.24355697485393404,
+     "sem": 0.10892199043352069,
+     "median": 11.86,
+     "q1": 11.84,
+     "q3": 11.88,
+     "min": 11.76,
+     "max": 12.37,
+     "ci95": [
+      11.639584072812449,
+      12.244415927187548
+     ]
+    },
+    {
+     "key": [
+      "HighDose"
+     ],
+     "n": 5,
+     "mean": 18.694,
+     "sd": 0.515053395290236,
+     "sem": 0.23033888078220752,
+     "median": 18.78,
+     "q1": 18.61,
+     "q3": 19.06,
+     "min": 17.86,
+     "max": 19.16,
+     "ci95": [
+      18.0544767419155,
+      19.333523258084497
+     ]
+    },
+    {
+     "key": [
+      "LowDose"
+     ],
+     "n": 5,
+     "mean": 15.597999999999999,
+     "sd": 0.56335601532246,
+     "sem": 0.25194046915888674,
+     "median": 15.76,
+     "q1": 15.55,
+     "q3": 15.77,
+     "min": 14.69,
+     "max": 16.22,
+     "ci95": [
+      14.898501117602573,
+      16.297498882397427
+     ]
+    }
+   ]
+  }
+ ],
+ "captions": [
+  "图 1. 合成示例数据（n = 15，每组 5 个重复）中三种施肥处理下株高的箱线图。颜色与填充纹理共同区分处理组，箱体为四分位距（IQR），箱内横线为中位数，须线延伸至 1.5×IQR 内最远的数据点，灰散点为单个样本，不表示误差线。"
+ ],
+ "captions_by_figure": [
+  {
+   "figure_id": "fig1",
+   "caption": "图 1. 合成示例数据（n = 15，每组 5 个重复）中三种施肥处理下株高的箱线图。颜色与填充纹理共同区分处理组，箱体为四分位距（IQR），箱内横线为中位数，须线延伸至 1.5×IQR 内最远的数据点，灰散点为单个样本，不表示误差线。"
+  }
+ ],
+ "caption": "图 1. 合成示例数据（n = 15，每组 5 个重复）中三种施肥处理下株高的箱线图。颜色与填充纹理共同区分处理组，箱体为四分位距（IQR），箱内横线为中位数，须线延伸至 1.5×IQR 内最远的数据点，灰散点为单个样本，不表示误差线。",
+ "plotting_code": [
+  "/app/output/code/fig1_plot.py"
+ ],
+ "stats": {
+  "figure_count": 1,
+  "by_figure": {
+   "fig1": {
+    "chart_type": "box",
+    "y": "plant_height_cm",
+    "x": "treatment",
+    "hue": null,
+    "units": {
+     "y": "cm"
+    },
+    "groups": [
+     {
+      "n": 5,
+      "mean": 11.941999999999998,
+      "sd": 0.24355697485393404,
+      "sem": 0.10892199043352069,
+      "median": 11.86,
+      "q1": 11.84,
+      "q3": 11.88,
+      "min": 11.76,
+      "max": 12.37,
+      "ci95": [
+       11.639584072812449,
+       12.244415927187548
+      ],
+      "key": [
+       "Control"
+      ]
+     },
+     {
+      "n": 5,
+      "mean": 18.694,
+      "sd": 0.515053395290236,
+      "sem": 0.23033888078220752,
+      "median": 18.78,
+      "q1": 18.61,
+      "q3": 19.06,
+      "min": 17.86,
+      "max": 19.16,
+      "ci95": [
+       18.0544767419155,
+       19.333523258084497
+      ],
+      "key": [
+       "HighDose"
+      ]
+     },
+     {
+      "n": 5,
+      "mean": 15.597999999999999,
+      "sd": 0.56335601532246,
+      "sem": 0.25194046915888674,
+      "median": 15.76,
+      "q1": 15.55,
+      "q3": 15.77,
+      "min": 14.69,
+      "max": 16.22,
+      "ci95": [
+       14.898501117602573,
+       16.297498882397427
+      ],
+      "key": [
+       "LowDose"
+      ]
+     }
+    ],
+    "n_total": 15,
+    "figure_id": "fig1",
+    "field_semantics": {},
+    "data_source": "/app/work/tiny_demo.csv",
+    "data_source_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46",
+    "data_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46",
+    "generated_at": "2026-12-17T07:14:10Z"
+   }
+  }
+ },
+ "statistical_tests": {
+  "performed": true,
+  "by_figure": {
+   "fig1": {
+    "test_family": "group comparison",
+    "groups": [
+     "Control",
+     "HighDose",
+     "LowDose"
+    ],
+    "alpha": 0.05,
+    "one_way_anova": {
+     "method": "One-way ANOVA (scipy.stats.f_oneway on raw values)",
+     "statistic_F": 266.9168964281817,
+     "p_value": 1.1290806351672288e-10,
+     "df_between": 2,
+     "df_within": 12
+    },
+    "kruskal_wallis": {
+     "method": "Kruskal-Wallis H (non-parametric)",
+     "H": 12.5,
+     "p_value": 0.0019304541362277095
+    },
+    "levene_equal_variance": {
+     "method": "Levene test (median-centered)",
+     "W": 0.6629228872757132,
+     "p_value": 0.5332351628249055
+    },
+    "post_hoc_tukey_hsd": {
+     "method": "Tukey HSD (Tukey-Kramer, studentized range)",
+     "df_within": 12,
+     "mse_within": 0.21398999999999993,
+     "comparisons": [
+      {
+       "pair": [
+        "Control",
+        "HighDose"
+       ],
+       "mean_difference": -6.752000000000001,
+       "q": 32.63778644419413,
+       "p_value_tukey_adjusted": 7.350875463885131e-11,
+       "significant_at_0_05": true
+      },
+      {
+       "pair": [
+        "Control",
+        "LowDose"
+       ],
+       "mean_difference": -3.6560000000000006,
+       "q": 17.672355930090895,
+       "p_value_tukey_adjusted": 8.626736192063333e-08,
+       "significant_at_0_05": true
+      },
+      {
+       "pair": [
+        "HighDose",
+        "LowDose"
+       ],
+       "mean_difference": 3.096,
+       "q": 14.965430514103229,
+       "p_value_tukey_adjusted": 5.417206807578623e-07,
+       "significant_at_0_05": true
+      }
+     ]
+    },
+    "post_hoc_dunn_holm": {
+     "method": "Dunn post-hoc after Kruskal-Wallis (tie-corrected normal approximation, Holm adjustment)",
+     "comparisons": [
+      {
+       "pair": [
+        "Control",
+        "HighDose"
+       ],
+       "mean_rank_difference": -10.0,
+       "z": -3.5355339059327373,
+       "p_value_unadjusted": 0.00040695201744495886,
+       "p_value_holm": 0.0012208560523348766,
+       "significant_at_0_05": true
+      },
+      {
+       "pair": [
+        "Control",
+        "LowDose"
+       ],
+       "mean_rank_difference": -5.0,
+       "z": -1.7677669529663687,
+       "p_value_unadjusted": 0.07709987174354177,
+       "p_value_holm": 0.15419974348708354,
+       "significant_at_0_05": false
+      },
+      {
+       "pair": [
+        "HighDose",
+        "LowDose"
+       ],
+       "mean_rank_difference": 5.0,
+       "z": 1.7677669529663687,
+       "p_value_unadjusted": 0.07709987174354177,
+       "p_value_holm": 0.15419974348708354,
+       "significant_at_0_05": false
+      }
+     ]
+    },
+    "shapiro_wilk_normality": {
+     "Control": {
+      "W": 0.7261253246409487,
+      "p_value": 0.017619634907717806
+     },
+     "HighDose": {
+      "W": 0.891543357534547,
+      "p_value": 0.36492341183009436
+     },
+     "LowDose": {
+      "W": 0.9018607293905515,
+      "p_value": 0.4202551577224741
+     }
+    },
+    "primary_p_value": 1.1290806351672288e-10,
+    "assumptions_note": "parametric tests assume independent observations; normality / equal-variance checks are reported where computed (Shapiro-Wilk per group, Levene); non-parametric alternatives are listed alongside."
+   }
+  },
+  "alpha": 0.05,
+  "multiple_comparisons": "pairwise post-hoc comparisons after a multi-group omnibus test use Tukey HSD (Tukey-Kramer) adjusted p-values; two-group tests are unadjusted and labelled so",
+  "not_computed": [
+   "chi-square test of independence (computed when bar_count has hue; otherwise needs two categorical variables)",
+   "Dunn post-hoc (computed after Kruskal-Wallis when >2 groups); Bayesian / equivalence tests"
+  ],
+  "note": "Only tests actually computed from the cleaned data are listed; every p-value comes from scipy.stats on the same values plotted by the figure.",
+  "findings": [
+   "fig1: one-way ANOVA F(2, 12) = 266.9, p = 1.13e-10; Kruskal-Wallis H = 12.5, p = 0.00193.",
+   "fig1: Tukey HSD pairwise comparisons significant at alpha=0.05: Control vs HighDose (mean diff -6.752, adjusted p = 7.35e-11); Control vs LowDose (mean diff -3.656, adjusted p = 8.63e-08); HighDose vs LowDose (mean diff 3.096, adjusted p = 5.42e-07).",
+   "fig1: Dunn post-hoc after Kruskal-Wallis (Holm-adjusted) significant at alpha=0.05: Control vs HighDose (z = -3.536, adjusted p = 0.00122).",
+   "fig1: Levene equal-variance test p = 0.533 (p < 0.05 indicates unequal variances)."
+  ]
+ },
+ "findings": [
+  "fig1: one-way ANOVA F(2, 12) = 266.9, p = 1.13e-10; Kruskal-Wallis H = 12.5, p = 0.00193.",
+  "fig1: Tukey HSD pairwise comparisons significant at alpha=0.05: Control vs HighDose (mean diff -6.752, adjusted p = 7.35e-11); Control vs LowDose (mean diff -3.656, adjusted p = 8.63e-08); HighDose vs LowDose (mean diff 3.096, adjusted p = 5.42e-07).",
+  "fig1: Dunn post-hoc after Kruskal-Wallis (Holm-adjusted) significant at alpha=0.05: Control vs HighDose (z = -3.536, adjusted p = 0.00122).",
+  "fig1: Levene equal-variance test p = 0.533 (p < 0.05 indicates unequal variances)."
+ ],
+ "conclusion": "fig1: one-way ANOVA F(2, 12) = 266.9, p = 1.13e-10; Kruskal-Wallis H = 12.5, p = 0.00193. fig1: Tukey HSD pairwise comparisons significant at alpha=0.05: Control vs HighDose (mean diff -6.752, adjusted p = 7.35e-11); Control vs LowDose (mean diff -3.656, adjusted p = 8.63e-08); HighDose vs LowDose (mean diff 3.096, adjusted p = 5.42e-07). fig1: Dunn post-hoc after Kruskal-Wallis (Holm-adjusted) significant at alpha=0.05: Control vs HighDose (z = -3.536, adjusted p = 0.00122). fig1: Levene equal-variance test p = 0.533 (p < 0.05 indicates unequal variances).",
+ "cleaning_report": {
+  "by_figure": {
+   "fig1": {
+    "figure_id": "fig1",
+    "rows_in": 15,
+    "rows_used": 15,
+    "rows_dropped": 0,
+    "cleaned_rows": 15,
+    "removed_row_numbers_1based": [],
+    "columns_used_by_figure": [
+     "treatment",
+     "plant_height_cm"
+    ],
+    "missing_by_column_used_here": {
+     "treatment": 0,
+     "plant_height_cm": 0
+    },
+    "nonnumeric_in_numeric_columns": {
+     "plant_height_cm": 0
+    },
+    "duplicate_rows_in_source": 0,
+    "missing_tokens_treated_as_NA": [
+     "",
+     "无",
+     "na",
+     "?",
+     "-",
+     "none",
+     "nan",
+     "--",
+     "n/a",
+     "缺失",
+     "null",
+     "—"
+    ],
+    "allowed_values_violations": {},
+    "decisions": [
+     "complete-case per figure: rows with missing/non-numeric values in the columns used by this figure are dropped for this figure only; no imputation is performed",
+     "literal missing tokens are read as NA (pandas defaults + configured token list)",
+     "duplicate rows are kept as-is unless the analyst documents a different rule in change_log",
+     "the cleaned table actually used by this figure is written to cleaned/cleaned_<figure_id>.csv; code/clean_<figure_id>.py regenerates it from code/data_<figure_id>.csv"
+    ],
+    "cleaned_csv": "/app/output/cleaned/cleaned_fig1.csv",
+    "clean_code_path": "/app/output/code/clean_fig1.py"
+   }
+  },
+  "summary": "Per-figure complete-case handling; cleaned tables are written to cleaned/cleaned_<figure_id>.csv and regenerated by code/clean_<figure_id>.py. No imputation was performed."
+ },
+ "cleaned_datasets": [
+  {
+   "figure_id": "fig1",
+   "cleaned_csv": "/app/output/cleaned/cleaned_fig1.csv",
+   "clean_code_path": "/app/output/code/clean_fig1.py",
+   "rows_in": 15,
+   "rows_used": 15,
+   "rows_dropped": 0,
+   "removed_row_numbers_1based": []
+  }
+ ],
+ "plotted_values": {
+  "fig1": [
+   {
+    "key": [
+     "Control"
+    ],
+    "n": 5,
+    "mean": 11.941999999999998,
+    "sd": 0.24355697485393404,
+    "sem": 0.10892199043352069,
+    "median": 11.86,
+    "q1": 11.84,
+    "q3": 11.88,
+    "min": 11.76,
+    "max": 12.37,
+    "ci95": [
+     11.639584072812449,
+     12.244415927187548
+    ]
+   },
+   {
+    "key": [
+     "HighDose"
+    ],
+    "n": 5,
+    "mean": 18.694,
+    "sd": 0.515053395290236,
+    "sem": 0.23033888078220752,
+    "median": 18.78,
+    "q1": 18.61,
+    "q3": 19.06,
+    "min": 17.86,
+    "max": 19.16,
+    "ci95": [
+     18.0544767419155,
+     19.333523258084497
+    ]
+   },
+   {
+    "key": [
+     "LowDose"
+    ],
+    "n": 5,
+    "mean": 15.597999999999999,
+    "sd": 0.56335601532246,
+    "sem": 0.25194046915888674,
+    "median": 15.76,
+    "q1": 15.55,
+    "q3": 15.77,
+    "min": 14.69,
+    "max": 16.22,
+    "ci95": [
+     14.898501117602573,
+     16.297498882397427
+    ]
+   }
+  ]
+ },
+ "methods": {
+  "descriptive": "group n, mean, SD (ddof=1), SEM=SD/sqrt(n), median, quartiles (linear interpolation), min/max, 95% CI = mean +/- t(0.975, n-1)*SEM",
+  "scatter": "Pearson r and two-sided p (scipy.stats.pearsonr); OLS line via numpy.polyfit(deg=1)",
+  "hist": "bin count = spec.bins or round(sqrt(n)) clipped to [5, 30]; numpy.histogram",
+  "corr_heatmap": "Pearson correlation matrix on complete cases of the listed numeric columns",
+  "line": "group mean +/- SD/SEM/95%CI per x value; x may be numeric, ISO date, or categorical"
+ },
+ "verification": {
+  "generated_at": "2026-12-17T07:14:17Z",
+  "n_rules": 16,
+  "n_fail": 0,
+  "rules": [
+   {
+    "id": "R1",
+    "pass": true,
+    "message": "result.json parsed; case_id='viz-demo-synthetic-001' vs case='viz-demo-synthetic-001'"
+   },
+   {
+    "id": "R2",
+    "pass": true,
+    "message": "11/11 output_contract fields present; missing=[]; unfilled_gaps=[]"
+   },
+   {
+    "id": "R3",
+    "pass": true,
+    "message": "required honesty fields missing=[]"
+   },
+   {
+    "id": "R4",
+    "pass": true,
+    "message": "1 figure(s); missing/empty files=[]"
+   },
+   {
+    "id": "R5",
+    "pass": true,
+    "message": "dpi={'fig1': 299.999}; required >=300; bad=[]"
+   },
+   {
+    "id": "R6",
+    "pass": true,
+    "message": "width deviates by <=1mm; bad=[]"
+   },
+   {
+    "id": "R7",
+    "pass": true,
+    "message": "svg XML valid and sized in mm; bad=[]"
+   },
+   {
+    "id": "R8",
+    "pass": true,
+    "message": "stats re-derived from each figure's snapshot; mismatches=[]"
+   },
+   {
+    "id": "R9",
+    "pass": true,
+    "message": "3 numeric token(s) checked against each figure's own stats (+allowed_numbers +caption_claims); untraceable=[]"
+   },
+   {
+    "id": "R10",
+    "pass": true,
+    "message": "caption length/error-bar definition; problems=[]"
+   },
+   {
+    "id": "R11",
+    "pass": true,
+    "message": "axis labels carry units; problems=[]"
+   },
+   {
+    "id": "R12",
+    "pass": true,
+    "message": "color-blind + greyscale audit (or secondary encoding); problems=[]"
+   },
+   {
+    "id": "R13",
+    "pass": true,
+    "message": "plot code + snapshot + cleaned dataset present/hash/row-consistent; problems=[]"
+   },
+   {
+    "id": "R14",
+    "pass": true,
+    "message": "generated plot code re-runs and reproduces each main PNG (pixel-compared); problems=[]"
+   },
+   {
+    "id": "R15",
+    "pass": true,
+    "message": "manifest plotted_values match each figure's stats.json (all summary fields); problems=[]"
+   },
+   {
+    "id": "R16",
+    "pass": true,
+    "message": "no credential-like tokens in outputs; hits=[]"
+   }
+  ],
+  "overall": "PASS"
+ },
+ "anomalies": [],
+ "uncertainty": [
+  "本结果仅依据本次 /input 中实际提供的数据与 case.json 约定生成；未对未提供的数据、未运行的对照或平台评分作任何假设。"
+ ],
+ "sources": [
+  {
+   "path": "/app/work/tiny_demo.csv",
+   "source_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46",
+   "snapshot": "/app/output/code/data_fig1.csv",
+   "snapshot_sha256": "0491af5b99fe27d4e1b6e6a28d1fa1faa189f56d4d476e1b0b928d03ffcf4d46"
+  }
+ ],
+ "change_log": [
+  {
+   "at": "2026-12-17T07:14:13Z",
+   "change": "initial assembly by vizkit assemble"
+  }
+ ],
+ "environment": {
+  "python": "3.12.11",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "matplotlib": "3.11.0",
+  "scipy": "1.17.1",
+  "PIL": "10.4.0"
+ },
+ "output_contract_fields": [
+  "figures",
+  "captions",
+  "plotting_code",
+  "stats",
+  "verification",
+  "anomalies",
+  "uncertainty",
+  "sources",
+  "change_log",
+  "case_id",
+  "status"
+ ],
+ "contract_gaps": [],
+ "output_contract_coverage": {
+  "figures": "present",
+  "captions": "present",
+  "plotting_code": "present",
+  "stats": "present",
+  "verification": "present",
+  "anomalies": "present",
+  "uncertainty": "present",
+  "sources": "present",
+  "change_log": "present",
+  "case_id": "present",
+  "status": "present"
+ },
+ "verification_summary": {
+  "rules_passed": 16,
+  "rules_total": 16,
+  "all_passed": true,
+  "report": "verify_report.json"
+ }
+}
